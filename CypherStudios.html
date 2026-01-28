@@ -1,0 +1,519 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red70\green137\blue204;\red23\green24\blue24;\red140\green211\blue254;
+\red202\green202\blue202;\red109\green109\blue109;\red194\green126\blue101;\red212\green212\blue212;\red167\green197\blue152;
+\red113\green192\blue131;\red109\green115\blue120;\red183\green111\blue247;\red54\green192\blue160;\red246\green124\blue48;
+}
+{\*\expandedcolortbl;;\cssrgb\c33725\c61176\c83922;\cssrgb\c11765\c12157\c12549;\cssrgb\c61176\c86275\c99608;
+\cssrgb\c83137\c83137\c83137;\cssrgb\c50196\c50196\c50196;\cssrgb\c80784\c56863\c47059;\cssrgb\c86275\c86275\c86275;\cssrgb\c70980\c80784\c65882;
+\cssrgb\c50588\c78824\c58431;\cssrgb\c50196\c52549\c54510;\cssrgb\c77255\c54118\c97647;\cssrgb\c23922\c78824\c69020;\cssrgb\c98039\c56471\c24314;
+}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 html\cf5 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf7 \strokec7 "en"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf7 \strokec7 "UTF-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "viewport"\cf5 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf7 \strokec7 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \strokec5 NEON LAB: Modular Audio Suite\cf6 \strokec6 </\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 link\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500&display=swap"\cf5 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf7 \strokec7 "stylesheet"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 :root\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --neon-blue:\cf5 \strokec5  #00f3ff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --neon-pink:\cf5 \strokec5  #ff00c8\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --neon-purple:\cf5 \strokec5  #bc13fe\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --bg-dark:\cf5 \strokec5  #050505\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --module-bg:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf9 \strokec9 20\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 20\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 25\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0.85\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 *\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 box-sizing:\cf5 \strokec5  \cf7 \strokec7 border-box\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 body\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  \cf7 \strokec7 var(--bg-dark)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-image:\cf5 \strokec5  \cb1 \
+\cb3                 \cf7 \strokec7 linear-gradient(rgba(\cf9 \strokec9 18\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 16\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 16\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0\cf7 \strokec7 )\cf5 \strokec5  \cf9 \strokec9 50%\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0.25\cf7 \strokec7 )\cf5 \strokec5  \cf9 \strokec9 50%\cf7 \strokec7 )\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 \cf7 \strokec7 linear-gradient(\cf9 \strokec9 90deg\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf9 \strokec9 255\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0.06\cf7 \strokec7 )\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 255\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0.02\cf7 \strokec7 )\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 255\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0.06\cf7 \strokec7 ))\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-size:\cf5 \strokec5  \cf9 \strokec9 100%\cf5 \strokec5  \cf9 \strokec9 2px\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 3px\cf5 \strokec5  \cf9 \strokec9 100%\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 white\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf10 \strokec10 'Rajdhani'\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 sans-serif\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin:\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 justify-content:\cf5 \strokec5  \cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 align-items:\cf5 \strokec5  \cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 min-height:\cf5 \strokec5  \cf9 \strokec9 100vh\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 overflow-x:\cf5 \strokec5  \cf7 \strokec7 hidden\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .rack-container\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf9 \strokec9 900px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 max-width:\cf5 \strokec5  \cf9 \strokec9 95vw\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  #111\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf9 \strokec9 4px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #222\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf9 \strokec9 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf9 \strokec9 20px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 50px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf9 \strokec9 0\cf8 \strokec8 ,\cf9 \strokec9 0\cf8 \strokec8 ,\cf9 \strokec9 0\cf8 \strokec8 ,\cf9 \strokec9 0.8\cf7 \strokec7 )\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 20px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 243\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 255\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0.2\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 header\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 justify-content:\cf5 \strokec5  \cf7 \strokec7 space-between\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 align-items:\cf5 \strokec5  \cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-bottom:\cf5 \strokec5  \cf9 \strokec9 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #333\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding-bottom:\cf5 \strokec5  \cf9 \strokec9 15px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-bottom:\cf5 \strokec5  \cf9 \strokec9 20px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 h1\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf10 \strokec10 'Orbitron'\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 sans-serif\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin:\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf9 \strokec9 1.5rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 letter-spacing:\cf5 \strokec5  \cf9 \strokec9 4px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 var(--neon-blue)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-shadow:\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 10px\cf5 \strokec5  \cf7 \strokec7 var(--neon-blue)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 /* Modules Layout */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .modules-grid\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 grid\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 grid-template-columns:\cf5 \strokec5  \cf9 \strokec9 1fr\cf5 \strokec5  \cf9 \strokec9 300px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 gap:\cf5 \strokec5  \cf9 \strokec9 20px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .module\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 var(--module-bg)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf9 \strokec9 1px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #444\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf9 \strokec9 5px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf9 \strokec9 15px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 /* Visualizer */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .viz-box\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf9 \strokec9 120px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  #000\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf9 \strokec9 1px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 var(--neon-blue)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-bottom:\cf5 \strokec5  \cf9 \strokec9 15px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 overflow:\cf5 \strokec5  \cf7 \strokec7 hidden\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 canvas\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 width:\cf5 \strokec5  \cf9 \strokec9 100%\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 height:\cf5 \strokec5  \cf9 \strokec9 100%\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 /* XY Pad */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #xy-pad\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf9 \strokec9 300px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 radial-gradient(circle\cf5 \strokec5  \cf7 \strokec7 at\cf5 \strokec5  \cf7 \strokec7 center\cf8 \strokec8 ,\cf5 \strokec5  #111 \cf9 \strokec9 0%\cf8 \strokec8 ,\cf5 \strokec5  #000 \cf9 \strokec9 100%\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf9 \strokec9 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 var(--neon-pink)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 cursor:\cf5 \strokec5  \cf7 \strokec7 crosshair\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 overflow:\cf5 \strokec5  \cf7 \strokec7 hidden\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .grid-line\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf9 \strokec9 255\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 200\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 0.1\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 #cursor\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf9 \strokec9 20px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf9 \strokec9 20px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf9 \strokec9 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 white\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf9 \strokec9 50%\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translate(\cf9 \strokec9 -50%\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 -50%\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 pointer-events:\cf5 \strokec5  \cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 15px\cf5 \strokec5  \cf7 \strokec7 var(--neon-pink)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 /* Controls */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .control-strip\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 gap:\cf5 \strokec5  \cf9 \strokec9 20px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-top:\cf5 \strokec5  \cf9 \strokec9 15px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .dial-group\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 flex-direction:\cf5 \strokec5  \cf7 \strokec7 column\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 align-items:\cf5 \strokec5  \cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 flex:\cf5 \strokec5  \cf9 \strokec9 1\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 input\cf8 \strokec8 [\cf7 \strokec7 type\cf8 \strokec8 =\cf7 \strokec7 range\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf9 \strokec9 100%\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 cursor:\cf5 \strokec5  \cf7 \strokec7 pointer\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 accent-color:\cf5 \strokec5  \cf7 \strokec7 var(--neon-blue)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 label\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf9 \strokec9 0.7rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-transform:\cf5 \strokec5  \cf7 \strokec7 uppercase\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 letter-spacing:\cf5 \strokec5  \cf9 \strokec9 1px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-top:\cf5 \strokec5  \cf9 \strokec9 5px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #aaa\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 /* Buttons */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-row\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 gap:\cf5 \strokec5  \cf9 \strokec9 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-top:\cf5 \strokec5  \cf9 \strokec9 20px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 button\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 transparent\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf9 \strokec9 1px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 var(--neon-blue)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 var(--neon-blue)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf10 \strokec10 'Orbitron'\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 sans-serif\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf9 \strokec9 10px\cf5 \strokec5  \cf9 \strokec9 20px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 cursor:\cf5 \strokec5  \cf7 \strokec7 pointer\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 all\cf5 \strokec5  \cf9 \strokec9 0.2s\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 flex:\cf5 \strokec5  \cf9 \strokec9 1\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 button:hover\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 var(--neon-blue)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 black\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 15px\cf5 \strokec5  \cf7 \strokec7 var(--neon-blue)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 button.active\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 var(--neon-pink)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-color:\cf5 \strokec5  \cf7 \strokec7 var(--neon-pink)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 white\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 /* Beat Machine */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .sampler-grid\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 grid\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 grid-template-columns:\cf5 \strokec5  \cf7 \strokec7 repeat(\cf9 \strokec9 2\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 1fr\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 gap:\cf5 \strokec5  \cf9 \strokec9 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .pad\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf9 \strokec9 80px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  #222\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf9 \strokec9 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 var(--neon-purple)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 flex-direction:\cf5 \strokec5  \cf7 \strokec7 column\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 justify-content:\cf5 \strokec5  \cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 align-items:\cf5 \strokec5  \cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 cursor:\cf5 \strokec5  \cf7 \strokec7 pointer\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf9 \strokec9 0.1s\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .pad:active\cf8 \strokec8 ,\cf5 \strokec5  \cf2 \strokec2 .pad.hit\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 var(--neon-purple)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf9 \strokec9 0.95\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 20px\cf5 \strokec5  \cf7 \strokec7 var(--neon-purple)\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .pad\cf5 \strokec5  \cf2 \strokec2 span\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 font-size:\cf5 \strokec5  \cf9 \strokec9 0.8rem\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf7 \strokec7 bold\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .pad\cf5 \strokec5  \cf2 \strokec2 small\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 font-size:\cf5 \strokec5  \cf9 \strokec9 0.6rem\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 color:\cf5 \strokec5  #888\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .file-input-wrapper\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 overflow:\cf5 \strokec5  \cf7 \strokec7 hidden\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 inline-block\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 #upload\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf9 \strokec9 100px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 right:\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf9 \strokec9 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 cursor:\cf5 \strokec5  \cf7 \strokec7 pointer\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .status-light\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf9 \strokec9 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf9 \strokec9 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf9 \strokec9 50%\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  #333\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 inline-block\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-right:\cf5 \strokec5  \cf9 \strokec9 5px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .status-light.on\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 background:\cf5 \strokec5  #0f0\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 0\cf5 \strokec5  \cf9 \strokec9 5px\cf5 \strokec5  #0f0\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 body\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "rack-container"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf6 \strokec6 <\cf2 \strokec2 header\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \strokec5 NEON\'95LAB \cf6 \strokec6 <\cf2 \strokec2 small\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "font-size: 0.5rem; vertical-align: middle;"\cf6 \strokec6 >\cf5 \strokec5 AUDIO ENGINE v2\cf6 \strokec6 </\cf2 \strokec2 small\cf6 \strokec6 ></\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "file-input-wrapper"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "upload-btn"\cf6 \strokec6 >\cf5 \strokec5 LOAD TRACK\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "file"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "upload"\cf5 \strokec5  \cf4 \strokec4 accept\cf6 \strokec6 =\cf7 \strokec7 "audio/*"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 header\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "modules-grid"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf11 \strokec11 <!-- Main Console -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "main-console"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "module viz-box"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 canvas\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "visualizer"\cf6 \strokec6 ></\cf2 \strokec2 canvas\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "module"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "xy-pad"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "cursor"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "position:absolute; bottom:10px; right:10px; font-size:0.6rem; color:var(--neon-pink)"\cf6 \strokec6 >\cf5 \strokec5 XY FX PAD: FILTER / DISTORTION\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "module control-strip"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "dial-group"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "range"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "vol"\cf5 \strokec5  \cf4 \strokec4 min\cf6 \strokec6 =\cf7 \strokec7 "0"\cf5 \strokec5  \cf4 \strokec4 max\cf6 \strokec6 =\cf7 \strokec7 "2"\cf5 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf7 \strokec7 "0.01"\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "1"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \strokec5 Master Vol\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "dial-group"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "range"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "pitch"\cf5 \strokec5  \cf4 \strokec4 min\cf6 \strokec6 =\cf7 \strokec7 "0.5"\cf5 \strokec5  \cf4 \strokec4 max\cf6 \strokec6 =\cf7 \strokec7 "2"\cf5 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf7 \strokec7 "0.01"\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "1"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \strokec5 Pitch/Speed\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "dial-group"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "range"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "distort"\cf5 \strokec5  \cf4 \strokec4 min\cf6 \strokec6 =\cf7 \strokec7 "0"\cf5 \strokec5  \cf4 \strokec4 max\cf6 \strokec6 =\cf7 \strokec7 "100"\cf5 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf7 \strokec7 "1"\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "0"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \strokec5 Crush\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "btn-row"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "playBtn"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u9654  START ENGINE\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "stopBtn"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u9632  KILL SIGNAL\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 <!-- Sampler Sidecar -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "sidecar"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "module"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "height: 100%;"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "margin-top:0; font-size: 0.9rem; border-bottom: 1px solid #333; padding-bottom: 5px;"\cf6 \strokec6 >\cf5 \strokec5 BEAT MACHINE\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "sampler-grid"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "pad"\cf5 \strokec5  \cf4 \strokec4 data-note\cf6 \strokec6 =\cf7 \strokec7 "C2"\cf6 \strokec6 ><\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 KICK\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ><\cf2 \strokec2 small\cf6 \strokec6 >\cf5 \strokec5 TR-808\cf6 \strokec6 </\cf2 \strokec2 small\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "pad"\cf5 \strokec5  \cf4 \strokec4 data-note\cf6 \strokec6 =\cf7 \strokec7 "D2"\cf6 \strokec6 ><\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 SNARE\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ><\cf2 \strokec2 small\cf6 \strokec6 >\cf5 \strokec5 LINN\cf6 \strokec6 </\cf2 \strokec2 small\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "pad"\cf5 \strokec5  \cf4 \strokec4 data-note\cf6 \strokec6 =\cf7 \strokec7 "F#2"\cf6 \strokec6 ><\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 HAT\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ><\cf2 \strokec2 small\cf6 \strokec6 >\cf5 \strokec5 909\cf6 \strokec6 </\cf2 \strokec2 small\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "pad"\cf5 \strokec5  \cf4 \strokec4 data-note\cf6 \strokec6 =\cf7 \strokec7 "A2"\cf6 \strokec6 ><\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 CLAP\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ><\cf2 \strokec2 small\cf6 \strokec6 >\cf5 \strokec5 ANALOG\cf6 \strokec6 </\cf2 \strokec2 small\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "pad"\cf5 \strokec5  \cf4 \strokec4 data-note\cf6 \strokec6 =\cf7 \strokec7 "C3"\cf6 \strokec6 ><\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 SUB\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ><\cf2 \strokec2 small\cf6 \strokec6 >\cf5 \strokec5 MOOG\cf6 \strokec6 </\cf2 \strokec2 small\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "pad"\cf5 \strokec5  \cf4 \strokec4 data-note\cf6 \strokec6 =\cf7 \strokec7 "E3"\cf6 \strokec6 ><\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 LEAD\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ><\cf2 \strokec2 small\cf6 \strokec6 >\cf5 \strokec5 FM\cf6 \strokec6 </\cf2 \strokec2 small\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "pad"\cf5 \strokec5  \cf4 \strokec4 data-note\cf6 \strokec6 =\cf7 \strokec7 "G3"\cf6 \strokec6 ><\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 NOISE\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ><\cf2 \strokec2 small\cf6 \strokec6 >\cf5 \strokec5 GLITCH\cf6 \strokec6 </\cf2 \strokec2 small\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "pad"\cf5 \strokec5  \cf4 \strokec4 data-note\cf6 \strokec6 =\cf7 \strokec7 "B3"\cf6 \strokec6 ><\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 VOX\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ><\cf2 \strokec2 small\cf6 \strokec6 >\cf5 \strokec5 REVERSE\cf6 \strokec6 </\cf2 \strokec2 small\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "margin-top:20px;"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "display:block; margin-bottom:10px;"\cf6 \strokec6 >\cf5 \strokec5 Filter Type\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 select\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "filterType"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "width:100%; background:#000; color:var(--neon-blue); border:1px solid #444; padding:5px;"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 option\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "lowpass"\cf6 \strokec6 >\cf5 \strokec5 Lowpass (Vintage)\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 option\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "highpass"\cf6 \strokec6 >\cf5 \strokec5 Highpass (Thin)\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 option\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "bandpass"\cf6 \strokec6 >\cf5 \strokec5 Bandpass (Radio)\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 select\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf11 \strokec11 // Audio Context Setup\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 let\cf5 \strokec5  audioCtx\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 let\cf5 \strokec5  mainBuffer \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 let\cf5 \strokec5  sourceNode \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 let\cf5 \strokec5  gainNode\cf8 \strokec8 ,\cf5 \strokec5  filterNode\cf8 \strokec8 ,\cf5 \strokec5  analyzerNode\cf8 \strokec8 ,\cf5 \strokec5  distortionNode\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf11 \strokec11 // UI Elements\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 const\cf5 \strokec5  playBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'playBtn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 const\cf5 \strokec5  stopBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'stopBtn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 const\cf5 \strokec5  upload \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'upload'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 const\cf5 \strokec5  xyPad \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'xy-pad'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 const\cf5 \strokec5  cursor \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'cursor'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf12 \strokec12 function\cf5 \strokec5  initAudio\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 audioCtx\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         audioCtx \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 window\cf8 \strokec8 .\cf13 \strokec13 AudioContext\cf5 \strokec5  \cf8 \strokec8 ||\cf5 \strokec5  window\cf8 \strokec8 .\cf5 \strokec5 webkitAudioContext\cf8 \strokec8 )();\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf11 \strokec11 // Setup Node Chain\cf5 \cb1 \strokec5 \
+\cb3         analyzerNode \cf8 \strokec8 =\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 createAnalyser\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         gainNode \cf8 \strokec8 =\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 createGain\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         filterNode \cf8 \strokec8 =\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 createBiquadFilter\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         distortionNode \cf8 \strokec8 =\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 createWaveShaper\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf11 \strokec11 // Default settings\cf5 \cb1 \strokec5 \
+\cb3         filterNode\cf8 \strokec8 .\cf5 \strokec5 type \cf8 \strokec8 =\cf5 \strokec5  \cf10 \strokec10 'lowpass'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         filterNode\cf8 \strokec8 .\cf5 \strokec5 frequency\cf8 \strokec8 .\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 20000\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf11 \strokec11 // Routing: Source -> Distortion -> Filter -> Gain -> Analyzer -> Output\cf5 \cb1 \strokec5 \
+\cb3         distortionNode\cf8 \strokec8 .\cf5 \strokec5 connect\cf8 \strokec8 (\cf5 \strokec5 filterNode\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         filterNode\cf8 \strokec8 .\cf5 \strokec5 connect\cf8 \strokec8 (\cf5 \strokec5 gainNode\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         gainNode\cf8 \strokec8 .\cf5 \strokec5 connect\cf8 \strokec8 (\cf5 \strokec5 analyzerNode\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         analyzerNode\cf8 \strokec8 .\cf5 \strokec5 connect\cf8 \strokec8 (\cf5 \strokec5 audioCtx\cf8 \strokec8 .\cf5 \strokec5 destination\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         setupVisualizer\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf11 \strokec11 // File Loading\cf5 \cb1 \strokec5 \
+\cb3     upload\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf10 \strokec10 'change'\cf8 \strokec8 ,\cf5 \strokec5  \cf12 \strokec12 async\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         initAudio\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  file \cf8 \strokec8 =\cf5 \strokec5  e\cf8 \strokec8 .\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 files\cf8 \strokec8 [\cf14 \strokec14 0\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 file\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  arrayBuffer \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  file\cf8 \strokec8 .\cf5 \strokec5 arrayBuffer\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         mainBuffer \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 decodeAudioData\cf8 \strokec8 (\cf5 \strokec5 arrayBuffer\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         playBtn\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  \cf10 \strokec10 "\uc0\u9654  READY: PLAY"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf11 \strokec11 // Playback Controls\cf5 \cb1 \strokec5 \
+\cb3     playBtn\cf8 \strokec8 .\cf5 \strokec5 onclick \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 mainBuffer\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 sourceNode\cf8 \strokec8 )\cf5 \strokec5  sourceNode\cf8 \strokec8 .\cf5 \strokec5 stop\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         sourceNode \cf8 \strokec8 =\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 createBufferSource\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         sourceNode\cf8 \strokec8 .\cf5 \strokec5 buffer \cf8 \strokec8 =\cf5 \strokec5  mainBuffer\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         sourceNode\cf8 \strokec8 .\cf5 \strokec5 loop \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf11 \strokec11 // Dynamic pitch control\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  pitchShift \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'pitch'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         sourceNode\cf8 \strokec8 .\cf5 \strokec5 playbackRate\cf8 \strokec8 .\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  pitchShift\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         sourceNode\cf8 \strokec8 .\cf5 \strokec5 connect\cf8 \strokec8 (\cf5 \strokec5 distortionNode\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         sourceNode\cf8 \strokec8 .\cf5 \strokec5 start\cf8 \strokec8 (\cf14 \strokec14 0\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         playBtn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf10 \strokec10 'active'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3     stopBtn\cf8 \strokec8 .\cf5 \strokec5 onclick \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 sourceNode\cf8 \strokec8 )\cf5 \strokec5  sourceNode\cf8 \strokec8 .\cf5 \strokec5 stop\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         playBtn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf10 \strokec10 'active'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf11 \strokec11 // Sliders & Dials\cf5 \cb1 \strokec5 \
+\cb3     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'vol'\cf8 \strokec8 ).\cf5 \strokec5 oninput \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 gainNode\cf8 \strokec8 )\cf5 \strokec5  gainNode\cf8 \strokec8 .\cf5 \strokec5 gain\cf8 \strokec8 .\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  e\cf8 \strokec8 .\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'pitch'\cf8 \strokec8 ).\cf5 \strokec5 oninput \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 sourceNode\cf8 \strokec8 )\cf5 \strokec5  sourceNode\cf8 \strokec8 .\cf5 \strokec5 playbackRate\cf8 \strokec8 .\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  e\cf8 \strokec8 .\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'filterType'\cf8 \strokec8 ).\cf5 \strokec5 onchange \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 filterNode\cf8 \strokec8 )\cf5 \strokec5  filterNode\cf8 \strokec8 .\cf5 \strokec5 type \cf8 \strokec8 =\cf5 \strokec5  e\cf8 \strokec8 .\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf11 \strokec11 // Distortion Curve (Bitcrush/Drive effect)\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 function\cf5 \strokec5  makeDistortionCurve\cf8 \strokec8 (\cf5 \strokec5 amount\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  k \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 typeof\cf5 \strokec5  amount \cf8 \strokec8 ===\cf5 \strokec5  \cf10 \strokec10 'number'\cf5 \strokec5  \cf8 \strokec8 ?\cf5 \strokec5  amount \cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 50\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3             n_samples \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 44100\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3             curve \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Float32Array\cf8 \strokec8 (\cf5 \strokec5 n_samples\cf8 \strokec8 ),\cf5 \cb1 \strokec5 \
+\cb3             deg \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 Math\cf8 \strokec8 .\cf13 \strokec13 PI\cf5 \strokec5  \cf8 \strokec8 /\cf5 \strokec5  \cf14 \strokec14 180\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3             i \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3             x\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 for\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5  \cf8 \strokec8 ;\cf5 \strokec5  i \cf8 \strokec8 <\cf5 \strokec5  n_samples\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 ++\cf5 \strokec5 i \cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             x \cf8 \strokec8 =\cf5 \strokec5  i \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 2\cf5 \strokec5  \cf8 \strokec8 /\cf5 \strokec5  n_samples \cf8 \strokec8 -\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             curve\cf8 \strokec8 [\cf5 \strokec5 i\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5  \cf14 \strokec14 3\cf5 \strokec5  \cf8 \strokec8 +\cf5 \strokec5  k \cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  x \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 20\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  deg \cf8 \strokec8 /\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5  \cf13 \strokec13 Math\cf8 \strokec8 .\cf13 \strokec13 PI\cf5 \strokec5  \cf8 \strokec8 +\cf5 \strokec5  k \cf8 \strokec8 *\cf5 \strokec5  \cf13 \strokec13 Math\cf8 \strokec8 .\cf5 \strokec5 abs\cf8 \strokec8 (\cf5 \strokec5 x\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 return\cf5 \strokec5  curve\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'distort'\cf8 \strokec8 ).\cf5 \strokec5 oninput \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 distortionNode\cf8 \strokec8 )\cf5 \strokec5  distortionNode\cf8 \strokec8 .\cf5 \strokec5 curve \cf8 \strokec8 =\cf5 \strokec5  makeDistortionCurve\cf8 \strokec8 (\cf5 \strokec5 parseInt\cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 .\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 value\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf11 \strokec11 // XY PAD LOGIC\cf5 \cb1 \strokec5 \
+\cb3     xyPad\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf10 \strokec10 'mousemove'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 audioCtx\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  rect \cf8 \strokec8 =\cf5 \strokec5  xyPad\cf8 \strokec8 .\cf5 \strokec5 getBoundingClientRect\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  x \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 .\cf5 \strokec5 clientX \cf8 \strokec8 -\cf5 \strokec5  rect\cf8 \strokec8 .\cf5 \strokec5 left\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 /\cf5 \strokec5  rect\cf8 \strokec8 .\cf5 \strokec5 width\cf8 \strokec8 ;\cf5 \strokec5  \cf11 \strokec11 // 0 to 1\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  y \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 .\cf5 \strokec5 clientY \cf8 \strokec8 -\cf5 \strokec5  rect\cf8 \strokec8 .\cf5 \strokec5 top\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 /\cf5 \strokec5  rect\cf8 \strokec8 .\cf5 \strokec5 height\cf8 \strokec8 ;\cf5 \strokec5  \cf11 \strokec11 // 0 to 1\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 // Move Cursor\cf5 \cb1 \strokec5 \
+\cb3         cursor\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 left \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 x \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 100\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 +\cf5 \strokec5  \cf10 \strokec10 '%'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         cursor\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 top \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 y \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 100\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 +\cf5 \strokec5  \cf10 \strokec10 '%'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 // Map X to Filter Cutoff (20Hz to 15000Hz)\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  freq \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 Math\cf8 \strokec8 .\cf5 \strokec5 pow\cf8 \strokec8 (\cf14 \strokec14 2\cf8 \strokec8 ,\cf5 \strokec5  x \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 10\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 20\cf8 \strokec8 ;\cf5 \strokec5  \cb1 \
+\cb3         filterNode\cf8 \strokec8 .\cf5 \strokec5 frequency\cf8 \strokec8 .\cf5 \strokec5 setTargetAtTime\cf8 \strokec8 (\cf5 \strokec5 freq\cf8 \strokec8 ,\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 currentTime\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 0.05\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 // Map Y to Resonance (Q)\cf5 \cb1 \strokec5 \
+\cb3         filterNode\cf8 \strokec8 .\cf13 \strokec13 Q\cf8 \strokec8 .\cf5 \strokec5 setTargetAtTime\cf8 \strokec8 ((\cf14 \strokec14 1\cf5 \strokec5  \cf8 \strokec8 -\cf5 \strokec5  y\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 30\cf8 \strokec8 ,\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 currentTime\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 0.05\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf11 \strokec11 // SAMPLER LOGIC\cf5 \cb1 \strokec5 \
+\cb3     \cf11 \strokec11 // Creating "Synth" tones using oscillators for the beat pads\cf5 \cb1 \strokec5 \
+\cb3     document\cf8 \strokec8 .\cf5 \strokec5 querySelectorAll\cf8 \strokec8 (\cf10 \strokec10 '.pad'\cf8 \strokec8 ).\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 pad \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         pad\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf10 \strokec10 'mousedown'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 audioCtx\cf8 \strokec8 )\cf5 \strokec5  initAudio\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             pad\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf10 \strokec10 'hit'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf11 \strokec11 // Create a quick synthesizer sound\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  osc \cf8 \strokec8 =\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 createOscillator\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  env \cf8 \strokec8 =\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 createGain\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  note \cf8 \strokec8 =\cf5 \strokec5  pad\cf8 \strokec8 .\cf5 \strokec5 dataset\cf8 \strokec8 .\cf5 \strokec5 note\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  freqMap \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\cf10 \strokec10 "C2"\cf8 \strokec8 :\cf14 \strokec14 65\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 "D2"\cf8 \strokec8 :\cf14 \strokec14 73\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 "F#2"\cf8 \strokec8 :\cf14 \strokec14 92\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 "A2"\cf8 \strokec8 :\cf14 \strokec14 110\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 "C3"\cf8 \strokec8 :\cf14 \strokec14 130\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 "E3"\cf8 \strokec8 :\cf14 \strokec14 164\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 "G3"\cf8 \strokec8 :\cf14 \strokec14 196\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 "B3"\cf8 \strokec8 :\cf14 \strokec14 246\cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             osc\cf8 \strokec8 .\cf5 \strokec5 type \cf8 \strokec8 =\cf5 \strokec5  note\cf8 \strokec8 .\cf5 \strokec5 includes\cf8 \strokec8 (\cf10 \strokec10 '2'\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 ?\cf5 \strokec5  \cf10 \strokec10 'square'\cf5 \strokec5  \cf8 \strokec8 :\cf5 \strokec5  \cf10 \strokec10 'sawtooth'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             osc\cf8 \strokec8 .\cf5 \strokec5 frequency\cf8 \strokec8 .\cf5 \strokec5 setValueAtTime\cf8 \strokec8 (\cf5 \strokec5 freqMap\cf8 \strokec8 [\cf5 \strokec5 note\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 ||\cf5 \strokec5  \cf14 \strokec14 440\cf8 \strokec8 ,\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 currentTime\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             env\cf8 \strokec8 .\cf5 \strokec5 gain\cf8 \strokec8 .\cf5 \strokec5 setValueAtTime\cf8 \strokec8 (\cf14 \strokec14 0.3\cf8 \strokec8 ,\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 currentTime\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             env\cf8 \strokec8 .\cf5 \strokec5 gain\cf8 \strokec8 .\cf5 \strokec5 exponentialRampToValueAtTime\cf8 \strokec8 (\cf14 \strokec14 0.001\cf8 \strokec8 ,\cf5 \strokec5  audioCtx\cf8 \strokec8 .\cf5 \strokec5 currentTime \cf8 \strokec8 +\cf5 \strokec5  \cf14 \strokec14 0.5\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             osc\cf8 \strokec8 .\cf5 \strokec5 connect\cf8 \strokec8 (\cf5 \strokec5 env\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             env\cf8 \strokec8 .\cf5 \strokec5 connect\cf8 \strokec8 (\cf5 \strokec5 audioCtx\cf8 \strokec8 .\cf5 \strokec5 destination\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             osc\cf8 \strokec8 .\cf5 \strokec5 start\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             osc\cf8 \strokec8 .\cf5 \strokec5 stop\cf8 \strokec8 (\cf5 \strokec5 audioCtx\cf8 \strokec8 .\cf5 \strokec5 currentTime \cf8 \strokec8 +\cf5 \strokec5  \cf14 \strokec14 0.5\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  pad\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf10 \strokec10 'hit'\cf8 \strokec8 ),\cf5 \strokec5  \cf14 \strokec14 150\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf11 \strokec11 // Visualizer Engine\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 function\cf5 \strokec5  setupVisualizer\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  canvas \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf10 \strokec10 'visualizer'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  canvasCtx \cf8 \strokec8 =\cf5 \strokec5  canvas\cf8 \strokec8 .\cf5 \strokec5 getContext\cf8 \strokec8 (\cf10 \strokec10 '2d'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         analyzerNode\cf8 \strokec8 .\cf5 \strokec5 fftSize \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 128\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  bufferLength \cf8 \strokec8 =\cf5 \strokec5  analyzerNode\cf8 \strokec8 .\cf5 \strokec5 frequencyBinCount\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  dataArray \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Uint8Array\cf8 \strokec8 (\cf5 \strokec5 bufferLength\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  draw\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             requestAnimationFrame\cf8 \strokec8 (\cf5 \strokec5 draw\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             analyzerNode\cf8 \strokec8 .\cf5 \strokec5 getByteFrequencyData\cf8 \strokec8 (\cf5 \strokec5 dataArray\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             canvasCtx\cf8 \strokec8 .\cf5 \strokec5 fillStyle \cf8 \strokec8 =\cf5 \strokec5  \cf10 \strokec10 '#000'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             canvasCtx\cf8 \strokec8 .\cf5 \strokec5 fillRect\cf8 \strokec8 (\cf14 \strokec14 0\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ,\cf5 \strokec5  canvas\cf8 \strokec8 .\cf5 \strokec5 width\cf8 \strokec8 ,\cf5 \strokec5  canvas\cf8 \strokec8 .\cf5 \strokec5 height\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  barWidth \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 canvas\cf8 \strokec8 .\cf5 \strokec5 width \cf8 \strokec8 /\cf5 \strokec5  bufferLength\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 2\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 let\cf5 \strokec5  x \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 for\cf5 \strokec5  \cf8 \strokec8 (\cf12 \strokec12 let\cf5 \strokec5  i \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \strokec5  i \cf8 \strokec8 <\cf5 \strokec5  bufferLength\cf8 \strokec8 ;\cf5 \strokec5  i\cf8 \strokec8 ++)\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  barHeight \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 dataArray\cf8 \strokec8 [\cf5 \strokec5 i\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 /\cf5 \strokec5  \cf14 \strokec14 255\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  canvas\cf8 \strokec8 .\cf5 \strokec5 height\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 \cf11 \strokec11 // Neon Gradient\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  r \cf8 \strokec8 =\cf5 \strokec5  dataArray\cf8 \strokec8 [\cf5 \strokec5 i\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 +\cf5 \strokec5  \cf8 \strokec8 (\cf14 \strokec14 25\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 i\cf8 \strokec8 /\cf5 \strokec5 bufferLength\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  g \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 250\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 i\cf8 \strokec8 /\cf5 \strokec5 bufferLength\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  b \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 255\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 canvasCtx\cf8 \strokec8 .\cf5 \strokec5 fillStyle \cf8 \strokec8 =\cf5 \strokec5  \cf10 \strokec10 `rgb(\cf8 \strokec8 $\{\cf5 \strokec5 r\cf8 \strokec8 \}\cf10 \strokec10 ,\cf8 \strokec8 $\{\cf5 \strokec5 g\cf8 \strokec8 \}\cf10 \strokec10 ,\cf8 \strokec8 $\{\cf5 \strokec5 b\cf8 \strokec8 \}\cf10 \strokec10 )`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 canvasCtx\cf8 \strokec8 .\cf5 \strokec5 fillRect\cf8 \strokec8 (\cf5 \strokec5 x\cf8 \strokec8 ,\cf5 \strokec5  canvas\cf8 \strokec8 .\cf5 \strokec5 height \cf8 \strokec8 -\cf5 \strokec5  barHeight\cf8 \strokec8 ,\cf5 \strokec5  barWidth \cf8 \strokec8 -\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ,\cf5 \strokec5  barHeight\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 x \cf8 \strokec8 +=\cf5 \strokec5  barWidth\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         draw\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf11 \strokec11 // Keyboard support for Sampler\cf5 \cb1 \strokec5 \
+\cb3     \cf12 \strokec12 const\cf5 \strokec5  keyMap \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\cf10 \strokec10 'q'\cf8 \strokec8 :\cf14 \strokec14 0\cf8 \strokec8 ,\cf10 \strokec10 'w'\cf8 \strokec8 :\cf14 \strokec14 1\cf8 \strokec8 ,\cf10 \strokec10 'e'\cf8 \strokec8 :\cf14 \strokec14 2\cf8 \strokec8 ,\cf10 \strokec10 'r'\cf8 \strokec8 :\cf14 \strokec14 3\cf8 \strokec8 ,\cf10 \strokec10 'a'\cf8 \strokec8 :\cf14 \strokec14 4\cf8 \strokec8 ,\cf10 \strokec10 's'\cf8 \strokec8 :\cf14 \strokec14 5\cf8 \strokec8 ,\cf10 \strokec10 'd'\cf8 \strokec8 :\cf14 \strokec14 6\cf8 \strokec8 ,\cf10 \strokec10 'f'\cf8 \strokec8 :\cf14 \strokec14 7\cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\cb3     window\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf10 \strokec10 'keydown'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  index \cf8 \strokec8 =\cf5 \strokec5  keyMap\cf8 \strokec8 [\cf5 \strokec5 e\cf8 \strokec8 .\cf5 \strokec5 key\cf8 \strokec8 .\cf5 \strokec5 toLowerCase\cf8 \strokec8 ()];\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 index \cf8 \strokec8 !==\cf5 \strokec5  \cf12 \strokec12 undefined\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 querySelectorAll\cf8 \strokec8 (\cf10 \strokec10 '.pad'\cf8 \strokec8 )[\cf5 \strokec5 index\cf8 \strokec8 ].\cf5 \strokec5 dispatchEvent\cf8 \strokec8 (\cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Event\cf8 \strokec8 (\cf10 \strokec10 'mousedown'\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 body\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 html\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+}
